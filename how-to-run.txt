@@ -1,0 +1,2 @@
+compile-javac --module-path "C:\javafx-sdk-25.0.1\lib" --add-modules javafx.controls,javafx.fxml,javafx.media -d out source/main/*.java
+run-java --module-path "C:\javafx-sdk-25.0.1\lib" --add-modules javafx.controls,javafx.fxml,javafx.media -cp out main.Main
